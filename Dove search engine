@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dove Search - Bharat Ka Apna Search Engine</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-style: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+        }
+        .logo {
+            font-size: 55px;
+            font-weight: bold;
+            color: #1a73e8;
+            margin-bottom: 5px;
+            letter-spacing: -1px;
+        }
+        .logo span {
+            color: #34a853;
+        }
+        .tagline {
+            font-size: 14px;
+            color: #5f6368;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+        .search-box {
+            display: flex;
+            align-items: center;
+            border: 1px solid #dfe1e5;
+            padding: 12px 15px;
+            border-radius: 30px;
+            background: #fff;
+            box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+        }
+        .search-box:hover {
+            box-shadow: 0 1px 8px rgba(32,33,36,0.35);
+        }
+        .search-box input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            padding-left: 10px;
+        }
+        .voice-btn {
+            background: none;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            color: #4285f4;
+        }
+        .btn-group {
+            margin-top: 25px;
+        }
+        .btn {
+            background-color: #f8f9fa;
+            border: 1px solid #f8f9fa;
+            border-radius: 4px;
+            color: #3c4043;
+            font-size: 14px;
+            margin: 5px;
+            padding: 10px 16px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            border: 1px solid #c6c6c6;
+            color: #202124;
+        }
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            font-size: 12px;
+            color: #70757a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Hamara Swadeshi Logo -->
+        <div class="logo">Dove<span>.</span></div>
+        <div class="tagline">🇮🇳 100% Swadeshi • Zero Ads • Direct Answer</div>
+
+        <!-- Search Bar with Voice Feature Idea -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Apni bhasha me bolkar ya likhkar search karein..." autofocus>
+            <button class="voice-btn" onclick="startVoice()">🎙️</button>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn" onclick="doveSearch()">Dove Search</button>
+            <button class="btn" onclick="kisanSpecial()">Kisan Seva Special 🌾</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 Dove Inc. • Clean & Safe Engine
+    </div>
+
+    <script>
+        function doveSearch() {
+            let query = document.getElementById('searchInput').value;
+            if(query.trim() !== "") {
+                alert("Dove AI Search abhi is par kaam kar raha hai! Aapne search kiya: " + query);
+                // Kal ko isme asli backend jodenge
+            } else {
+                alert("Kuch toh likho ya bolo, CEO Saheb!");
+            }
+        }
+
+        function startVoice() {
+            alert("🎙️ Voice Search Chalne Wala Hai: Bhojpuri, Haryanvi, Rajasthani sab chalega!");
+        }
+
+        function kisanSpecial() {
+            alert("🌾 Mandi Bhav aur Fasal ki jankari wala special features jald hi live hoga!");
+        }
+    </script>
+
+</body>
+</html>
